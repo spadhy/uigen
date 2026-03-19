@@ -1,0 +1,48 @@
+[     101ms] [ERROR] ./src/lib/provider.ts:58:7
+Parsing ecmascript source code failed
+  56 |
+  57 |     const yieldText = async (text: string, delayMs: number) => {
+> 58 |       yield { type: "text-start", id: "text_1" };
+     |       ^^^^^
+  59 |       for (const char of text) {
+  60 |         yield { type: "text-delta", id: "text_1", delta: char };
+  61 |         await this.delay(delayMs);
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/provider.ts
+    ./src/app/api/chat/route.ts @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     305ms] [ERROR] ./src/lib/provider.ts:58:7
+Parsing ecmascript source code failed
+  56 |
+  57 |     const yieldText = async (text: string, delayMs: number) => {
+> 58 |       yield { type: "text-start", id: "text_1" };
+     |       ^^^^^
+  59 |       for (const char of text) {
+  60 |         yield { type: "text-delta", id: "text_1", delta: char };
+  61 |         await this.delay(delayMs);
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/provider.ts
+    ./src/app/api/chat/route.ts @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
+[     338ms] [ERROR] ./src/lib/provider.ts:58:7
+Parsing ecmascript source code failed
+  56 |
+  57 |     const yieldText = async (text: string, delayMs: number) => {
+> 58 |       yield { type: "text-start", id: "text_1" };
+     |       ^^^^^
+  59 |       for (const char of text) {
+  60 |         yield { type: "text-delta", id: "text_1", delta: char };
+  61 |         await this.delay(delayMs);
+
+Expression expected
+
+Import trace:
+  App Route:
+    ./src/lib/provider.ts
+    ./src/app/api/chat/route.ts @ http://localhost:3003/_next/static/chunks/node_modules_next_dist_b0daae9a._.js:2359
