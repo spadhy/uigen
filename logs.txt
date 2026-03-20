@@ -1,0 +1,10 @@
+ ⚠ Port 3000 is in use by process 19266, using available port 3006 instead.
+   ▲ Next.js 15.5.13 (Turbopack)
+   - Local:        http://localhost:3006
+   - Network:      http://172.20.1.97:3006
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Compiled middleware in 136ms
+ ✓ Ready in 999ms
+[?25h
